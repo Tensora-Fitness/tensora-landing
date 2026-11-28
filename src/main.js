@@ -197,7 +197,7 @@ app.innerHTML = `
       <div class="contact-links"><a href="mailto:contactus@tensora.fit">${icon("mail")}<span><small>Email</small>contactus@tensora.fit</span>${icon("diagonal")}</a><a href="https://github.com/TensoraHealthAndFitness" target="_blank" rel="noopener noreferrer" aria-label="TensoraHealthAndFitness on GitHub (opens in a new tab)">${icon("github")}<span><small>GitHub</small>Tensora<wbr />Health<wbr />And<wbr />Fitness</span>${icon("diagonal")}</a></div>
     </section>
   </main>
-  <footer class="site-footer wrap">${logo(true)}<p>© 2026 Tensora, an app by Tensora</p><nav aria-label="Footer"><a href="https://tensora.fit/privacy.html">Privacy policy</a><a href="https://tensora.fit/terms.html">Terms</a><a href="#contact">Contact</a><a href="#top">Back to top ${icon("diagonal")}</a></nav></footer>
+  <footer class="site-footer wrap">${logo(true)}<p>© 2026 Tensora, an app by Tensora</p><nav aria-label="Footer"><a href="/privacy.html">Privacy policy</a><a href="/terms.html">Terms</a><a href="#contact">Contact</a><a href="#top">Back to top ${icon("diagonal")}</a></nav></footer>
   <dialog class="demo-dialog" aria-labelledby="dialog-title"><div class="dialog-header"><h2 id="dialog-title">App demo</h2><button class="icon-button dialog-close" aria-label="Close demo" type="button">${icon("close")}</button></div><div class="dialog-media"></div></dialog>
 `;
 
