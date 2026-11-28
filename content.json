@@ -1,0 +1,323 @@
+{
+  "hero": {
+    "eyebrow": "Training planner for Android and iOS",
+    "title": "Train for the body you are building",
+    "description": "Tensora plans your week, logs every set and paints the work onto a 3D body, so you can see which muscles are growing and which ones you skip."
+  },
+  "chapters": [
+    {
+      "id": "plan",
+      "eyebrow": "01 · Blueprint",
+      "title": "A week planned around you",
+      "description": "Tensora builds your training week from your height, weight, goal, experience, days per week and session length. Open the app and today is already laid out.",
+      "featureEyebrow": "Blueprint · 01",
+      "main": {
+        "title": "Today, ready when you are",
+        "description": "Today’s session card shows where the workout came from, how long it takes and which regions it trains. Your weekly volume target sits right underneath, so you always know how far into the week you are.",
+        "bullets": [
+          "Session length, exercise count and total sets at a glance",
+          "A source chip for program, routine or generated sessions",
+          "Weekly sets against your target, with the top muscles"
+        ],
+        "clip": "blueprint-today",
+        "label": "Today, ready when you are"
+      },
+      "demos": [
+        {
+          "title": "Today, ready when you are",
+          "description": "Today’s session card shows where the workout came from, how long it takes and which regions it trains. Your weekly volume target sits right underneath, so you always know how far into the week you are.",
+          "bullets": [
+            "Session length, exercise count and total sets at a glance",
+            "A source chip for program, routine or generated sessions",
+            "Weekly sets against your target, with the top muscles"
+          ],
+          "clip": "blueprint-today",
+          "label": "Today, ready when you are"
+        },
+        {
+          "title": "Swap today for rest, a routine or another day",
+          "clip": "blueprint-swap-day",
+          "label": "Change the whole day in one sheet"
+        },
+        {
+          "title": "Swap any exercise for one that hits the same muscle",
+          "clip": "blueprint-swap-exercise",
+          "label": "Swap one exercise"
+        }
+      ]
+    },
+    {
+      "id": "train",
+      "eyebrow": "02 · Grind",
+      "title": "Log sets without breaking focus",
+      "description": "Grind is the live workout screen. Big steppers, a rest timer that starts on its own and instructions one scroll away.",
+      "featureEyebrow": "Grind · 02",
+      "main": {
+        "title": "Log a set in a few taps",
+        "description": "Pick the set type, step the weight and reps, tap Log set. The rest timer starts straight away and the set lands in the list below.",
+        "bullets": [
+          "Working, warm up, drop and failure sets",
+          "Weight in kilograms or pounds, reps and optional effort",
+          "Every exercise keeps its own timer, so your workout time stays honest"
+        ],
+        "clip": "grind-log-set",
+        "label": "Log a set in a few taps"
+      },
+      "demos": [
+        {
+          "title": "Log a set in a few taps",
+          "description": "Pick the set type, step the weight and reps, tap Log set. The rest timer starts straight away and the set lands in the list below.",
+          "bullets": [
+            "Working, warm up, drop and failure sets",
+            "Weight in kilograms or pounds, reps and optional effort",
+            "Every exercise keeps its own timer, so your workout time stays honest"
+          ],
+          "clip": "grind-log-set",
+          "label": "Log a set in a few taps"
+        },
+        {
+          "title": "Form cues and alternatives on the same screen",
+          "clip": "grind-how-to",
+          "label": "Form cues and alternatives on the same screen"
+        },
+        {
+          "title": "Add an exercise mid workout and keep your logged sets",
+          "clip": "grind-add-alternative",
+          "label": "Add an exercise mid workout"
+        }
+      ]
+    },
+    {
+      "id": "history",
+      "eyebrow": "03 · Pivot",
+      "title": "Every workout, every number, every streak",
+      "description": "Pivot is your training history. Charts, calendars, measurements and the full detail of every session you have logged.",
+      "featureEyebrow": "Pivot · 03",
+      "main": {
+        "title": "One chart, three ways to read it",
+        "description": "The Training card switches between duration, volume and reps, for this week, this month or this year, with the change against the previous period.",
+        "bullets": [
+          "Duration, volume or reps",
+          "Week, month or year",
+          "A monthly summary of workouts, volume and streak"
+        ],
+        "clip": "pivot-training-chart",
+        "label": "One chart, three ways to read it"
+      },
+      "demos": [
+        {
+          "title": "One chart, three ways to read it",
+          "description": "The Training card switches between duration, volume and reps, for this week, this month or this year, with the change against the previous period.",
+          "bullets": [
+            "Duration, volume or reps",
+            "Week, month or year",
+            "A monthly summary of workouts, volume and streak"
+          ],
+          "clip": "pivot-training-chart",
+          "label": "One chart, three ways to read it"
+        },
+        {
+          "title": "Every workout in full, even ones you forgot to log",
+          "clip": "pivot-workout-detail",
+          "label": "Every workout and exercise"
+        },
+        {
+          "title": "Streak calendar and a year heatmap",
+          "clip": "pivot-calendar-month",
+          "label": "Calendar and year heatmap"
+        },
+        {
+          "title": "A balance radar for your physique",
+          "clip": "pivot-stats-calendar",
+          "label": "Balance radar and streaks"
+        },
+        {
+          "title": "16 body measurements with trend charts",
+          "clip": "pivot-measures",
+          "label": "Measurements beyond body weight"
+        }
+      ]
+    },
+    {
+      "id": "physique",
+      "eyebrow": "04 · Physique",
+      "title": "See where your training actually lands",
+      "description": "Every working set is mapped onto the muscles it trains. Turn the body in 3D, switch the period and see what is growing and what is falling behind.",
+      "featureEyebrow": "Physique · 04",
+      "main": {
+        "title": "A muscle map you can turn in your hand",
+        "description": "Body distribution colours each muscle by the training it got against ideal training over the same period. Drag to rotate the full 3D model, or flip to the 2D front and back view.",
+        "bullets": [
+          "2D or 3D, front and back",
+          "100% means five hard sets, three times a week",
+          "Last week, last month or last year"
+        ],
+        "clip": "physique-3d",
+        "label": "A muscle map you can turn in your hand"
+      },
+      "demos": [
+        {
+          "title": "A muscle map you can turn in your hand",
+          "description": "Body distribution colours each muscle by the training it got against ideal training over the same period. Drag to rotate the full 3D model, or flip to the 2D front and back view.",
+          "bullets": [
+            "2D or 3D, front and back",
+            "100% means five hard sets, three times a week",
+            "Last week, last month or last year"
+          ],
+          "clip": "physique-3d",
+          "label": "A muscle map you can turn in your hand"
+        },
+        {
+          "title": "See which muscles are ready to train",
+          "clip": "physique-recovery",
+          "label": "Know what is ready to train"
+        },
+        {
+          "title": "Strength score, weekly volume and records",
+          "clip": "physique-strength",
+          "label": "Strength and records from your own logs"
+        },
+        {
+          "title": "Shade the map by week, month or year",
+          "clip": "physique-period",
+          "label": "Week, month or year"
+        }
+      ]
+    },
+    {
+      "id": "coach",
+      "eyebrow": "05 · Coach",
+      "title": "Programs when you want structure",
+      "description": "Fifteen programs and thirty standalone routines, for the gym, for dumbbells only, for bodyweight, bands, suspension trainers and hotel rooms.",
+      "featureEyebrow": "Coach · 05",
+      "main": {
+        "title": "Programs for every level and setup",
+        "description": "Browse fifteen programs, from Starter Full Body to Upper / Lower Hypertrophy. Each one shows its day routines and how to progress. Follow one and its days land on your training week, and Blueprint and Grind follow along.",
+        "bullets": [
+          "Filters for goal, level, days per week and equipment",
+          "Day routines with time and muscles worked",
+          "Follow a program and Coach tracks the week for you"
+        ],
+        "clip": "coach-program",
+        "label": "Programs for every level and setup"
+      },
+      "demos": [
+        {
+          "title": "Programs for every level and setup",
+          "description": "Browse fifteen programs, from Starter Full Body to Upper / Lower Hypertrophy. Each one shows its day routines and how to progress. Follow one and its days land on your training week, and Blueprint and Grind follow along.",
+          "bullets": [
+            "Filters for goal, level, days per week and equipment",
+            "Day routines with time and muscles worked",
+            "Follow a program and Coach tracks the week for you"
+          ],
+          "clip": "coach-program",
+          "label": "Programs for every level and setup"
+        },
+        {
+          "title": "Read every routine before you start",
+          "clip": "coach-routine",
+          "label": "Routines you can read before you start"
+        }
+      ]
+    }
+  ],
+  "comparison": [
+    {
+      "title": "Most workout logs",
+      "items": [
+        "Leave you to decide what to train today",
+        "Show rows of numbers, not muscles",
+        "Lose the session when the app closes",
+        "Never tell you which muscle is falling behind"
+      ]
+    },
+    {
+      "title": "Tensora",
+      "items": [
+        "Builds your week from your body, goal and schedule",
+        "Maps every set onto a 2D and 3D body",
+        "Saves the workout as you go and syncs when online",
+        "Shows recovery and balance, so you know where to aim"
+      ]
+    }
+  ],
+  "steps": [
+    {
+      "title": "Tell it about you",
+      "description": "Height, weight, your goal and how often you can train. Four short steps, no account to create."
+    },
+    {
+      "title": "Train today’s plan",
+      "description": "Open Tensora, start the session and log each set in Grind with a rest timer running for you."
+    },
+    {
+      "title": "Watch the map fill in",
+      "description": "Physique and Pivot turn your sets into a muscle map, recovery estimates, charts and streaks."
+    }
+  ],
+  "details": [
+    {
+      "title": "Set up in four steps",
+      "description": "Height and weight on ruler pickers, your goal (Aesthetic, Athletic or Powerlifter), your training setup and an optional baseline photo."
+    },
+    {
+      "title": "A proper workout summary",
+      "description": "Name the session, see duration, volume and sets, add photos from the camera or library and choose who can see it."
+    },
+    {
+      "title": "Works without signal",
+      "description": "Workouts, measurements and photos save on the phone first and sync when you are back online."
+    },
+    {
+      "title": "Nothing lost mid workout",
+      "description": "The workout in progress is saved as you go and restored if the app is closed."
+    },
+    {
+      "title": "Light and dark",
+      "description": "Follow the phone or pick a theme. Contrast is checked on every screen."
+    },
+    {
+      "title": "Metric or imperial",
+      "description": "Kilograms or pounds, centimetres or inches, everywhere in the app."
+    }
+  ],
+  "faq": [
+    {
+      "question": "Do I need to create an account?",
+      "answer": "No. Each phone gets its own account automatically, so you can start training straight after the four setup steps. There is no login screen."
+    },
+    {
+      "question": "Does it work in a gym with no signal?",
+      "answer": "Yes. Workouts, measurements and photos are saved on the phone first and sent to the server with retries once you are back online."
+    },
+    {
+      "question": "What happens if the app closes during a workout?",
+      "answer": "The workout in progress is saved continuously. Open the app again and it picks up where you left off, with every logged set in place."
+    },
+    {
+      "question": "Do I need a full gym?",
+      "answer": "No. There are programs and routines for dumbbells only, bodyweight, resistance bands, suspension trainers and travel, as well as full gym setups."
+    },
+    {
+      "question": "How is the muscle map percentage worked out?",
+      "answer": "Each muscle compares the training it got with ideal training over the same period. 100% means five hard sets, three times a week."
+    },
+    {
+      "question": "Can I follow a program and still change a day?",
+      "answer": "Yes. You follow one program at a time, and swapping today’s workout overrides that single day without changing the program."
+    },
+    {
+      "question": "Can I add a workout I forgot to log?",
+      "answer": "Yes. Tap the day in the Pivot calendar and choose Log workout to fill it in."
+    },
+    {
+      "question": "Kilograms or pounds?",
+      "answer": "Either. Metric and imperial units work across the whole app."
+    }
+  ],
+  "vision": {
+    "title": "Accessible, AI powered fitness for everyone in the world",
+    "description": "That is the vision of Tensora. Tensora is the app that makes it practical: a plan built around you, a log that keeps up in the gym, and a body map that shows what your training is building."
+  },
+  "statement": "Every set you log lands on a muscle you can see. Every week shows you where to aim next."
+}

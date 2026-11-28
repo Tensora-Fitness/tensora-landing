@@ -1,0 +1,632 @@
+[
+  {
+    "path": "brand/tensora-logo.webp",
+    "source": "https://tensora.fit/brand/tensora-logo.webp",
+    "bytes": 13110,
+    "sha256": "e89354306f2a30f3b321075ecb0a400a9f48d4e115940cc1524c987bf3942376"
+  },
+  {
+    "path": "brand/tensora-icon-64.png",
+    "source": "https://tensora.fit/brand/tensora-icon-64.png",
+    "bytes": 5235,
+    "sha256": "767d6b9d82ac593126802065c3fcb1c8b13f320f0608da66942a1ec0f53dc406"
+  },
+  {
+    "path": "brand/tensora-icon-180.png",
+    "source": "https://tensora.fit/brand/tensora-icon-180.png",
+    "bytes": 26943,
+    "sha256": "8228cb49407804528803621de00c940f47411558d7a104f64f5990023fe8022e"
+  },
+  {
+    "path": "media/blueprint-swap-day.webm",
+    "source": "https://tensora.fit/media/blueprint-swap-day.webm?v=4",
+    "bytes": 697932,
+    "sha256": "0962977c31355bab48939809fad144f7814460e40c97310dd8c450a5ce2a17a8"
+  },
+  {
+    "path": "media/blueprint-swap-day.mp4",
+    "source": "https://tensora.fit/media/blueprint-swap-day.mp4?v=4",
+    "bytes": 688030,
+    "sha256": "30e84611ca2bc1b4a708d0d8e664b50ec01a293dd1f1630f0453b5bc8a7ecfc6"
+  },
+  {
+    "path": "media/blueprint-swap-day.jpg",
+    "source": "https://tensora.fit/media/blueprint-swap-day.jpg?v=4",
+    "bytes": 44837,
+    "sha256": "072603bf0f19754027952dda6be0b46aeec04142090a01066f3ae8ece69645e8"
+  },
+  {
+    "path": "media/blueprint-swap-day-dark.webm",
+    "source": "https://tensora.fit/media/blueprint-swap-day-dark.webm?v=5",
+    "bytes": 923428,
+    "sha256": "9cba864aaa2f961b9ca27d0009c6ec7a967401ab4f9d25e552ec0b3598c7cdd1"
+  },
+  {
+    "path": "media/blueprint-swap-day-dark.mp4",
+    "source": "https://tensora.fit/media/blueprint-swap-day-dark.mp4?v=5",
+    "bytes": 953157,
+    "sha256": "2334a440231fcce61fbbb2e39ea3afe1d81ac3219fd1e5438d72443fa1e371ca"
+  },
+  {
+    "path": "media/blueprint-swap-day-dark.jpg",
+    "source": "https://tensora.fit/media/blueprint-swap-day-dark.jpg?v=5",
+    "bytes": 51183,
+    "sha256": "10108ddb6f064b1dc1c6546d48e4c2d0e280e4fc0145ddadb2b32e5f6a6edab1"
+  },
+  {
+    "path": "media/blueprint-swap-exercise.webm",
+    "source": "https://tensora.fit/media/blueprint-swap-exercise.webm?v=4",
+    "bytes": 400013,
+    "sha256": "b4b1b8610b0cca025b231ddee4258cbb5541687f2c687c7d31b284ffc5d01473"
+  },
+  {
+    "path": "media/blueprint-swap-exercise.mp4",
+    "source": "https://tensora.fit/media/blueprint-swap-exercise.mp4?v=4",
+    "bytes": 365936,
+    "sha256": "002bca845f2fa125ed93c6d43b17be5bd23eeeb695176db624a51f6147890b2f"
+  },
+  {
+    "path": "media/blueprint-swap-exercise.jpg",
+    "source": "https://tensora.fit/media/blueprint-swap-exercise.jpg?v=4",
+    "bytes": 40245,
+    "sha256": "f3d9b9d4235d0bfbc3648c8becf2c785fe718a67d1f9bd7f57daff4952fff89e"
+  },
+  {
+    "path": "media/blueprint-swap-exercise-dark.webm",
+    "source": "https://tensora.fit/media/blueprint-swap-exercise-dark.webm?v=5",
+    "bytes": 312042,
+    "sha256": "87147cbc1045e0e2dfdcadec5815545cf339481a0113ec625d433271b70a5b10"
+  },
+  {
+    "path": "media/blueprint-swap-exercise-dark.mp4",
+    "source": "https://tensora.fit/media/blueprint-swap-exercise-dark.mp4?v=5",
+    "bytes": 312918,
+    "sha256": "405406562e27a45fdaa487faa597a63721bfce15208982f90aa17265689d7898"
+  },
+  {
+    "path": "media/blueprint-swap-exercise-dark.jpg",
+    "source": "https://tensora.fit/media/blueprint-swap-exercise-dark.jpg?v=5",
+    "bytes": 51387,
+    "sha256": "3cf7c0a53a291a92c3208e16c33a51e0429fa75f95e022d7ba41dcd131c6029f"
+  },
+  {
+    "path": "media/blueprint-today.webm",
+    "source": "https://tensora.fit/media/blueprint-today.webm?v=4",
+    "bytes": 469969,
+    "sha256": "f3eddf8e1e7ee3202535d4a3d067bf08046541673915931b9268ffebb535e594"
+  },
+  {
+    "path": "media/blueprint-today.mp4",
+    "source": "https://tensora.fit/media/blueprint-today.mp4?v=4",
+    "bytes": 377326,
+    "sha256": "c9a08086cc627b48e68d9d673078fdf61427289e95bfbfed55469a018fcd0975"
+  },
+  {
+    "path": "media/blueprint-today.jpg",
+    "source": "https://tensora.fit/media/blueprint-today.jpg?v=4",
+    "bytes": 39934,
+    "sha256": "f44f01101132e23030253ad3111e7210986ba97063874d9949eb07db89d4008a"
+  },
+  {
+    "path": "media/blueprint-today-dark.webm",
+    "source": "https://tensora.fit/media/blueprint-today-dark.webm?v=5",
+    "bytes": 354765,
+    "sha256": "19370d38abd64420532549a00c57edb60e40a7bcf5bab2bd6a6423b3923e95e0"
+  },
+  {
+    "path": "media/blueprint-today-dark.mp4",
+    "source": "https://tensora.fit/media/blueprint-today-dark.mp4?v=5",
+    "bytes": 324443,
+    "sha256": "b6f3598539cc2e5e9a0667f343d15cefa62d29136b4d38d5d81672cb7bfffccd"
+  },
+  {
+    "path": "media/blueprint-today-dark.jpg",
+    "source": "https://tensora.fit/media/blueprint-today-dark.jpg?v=5",
+    "bytes": 38158,
+    "sha256": "bdb61a7d42914d27da3311b31bc29a0f2bd2e427a87c88762a3a3659500bf347"
+  },
+  {
+    "path": "media/coach-program.webm",
+    "source": "https://tensora.fit/media/coach-program.webm?v=4",
+    "bytes": 467426,
+    "sha256": "bb643798b61360f96c96d2fbaa8677a786e6b6ba507158e0c4b19227a5fc0620"
+  },
+  {
+    "path": "media/coach-program.mp4",
+    "source": "https://tensora.fit/media/coach-program.mp4?v=4",
+    "bytes": 418099,
+    "sha256": "b97e5a0626c140f44910711e568b7837ca2e207adfbce171e3a788bc3108448c"
+  },
+  {
+    "path": "media/coach-program.jpg",
+    "source": "https://tensora.fit/media/coach-program.jpg?v=4",
+    "bytes": 45097,
+    "sha256": "4a09b023e6af9879bf771f8f3f1a72b8325d4ed786ea7f80eb2f9338dcdb7948"
+  },
+  {
+    "path": "media/coach-program-dark.webm",
+    "source": "https://tensora.fit/media/coach-program-dark.webm?v=5",
+    "bytes": 428093,
+    "sha256": "64a77a7da1f83a1d313324765df1f9d37731908dc7e2499a5c5e16f9729440ee"
+  },
+  {
+    "path": "media/coach-program-dark.mp4",
+    "source": "https://tensora.fit/media/coach-program-dark.mp4?v=5",
+    "bytes": 393924,
+    "sha256": "ff354c95d5e44bef46c73b65ff1ae667a5fd2df010f86911d149984336e25f58"
+  },
+  {
+    "path": "media/coach-program-dark.jpg",
+    "source": "https://tensora.fit/media/coach-program-dark.jpg?v=5",
+    "bytes": 55067,
+    "sha256": "66212f58d7fc1c98dc5079f189438beda1652ea2e989fd21c7bc38d26661b4ce"
+  },
+  {
+    "path": "media/coach-routine.webm",
+    "source": "https://tensora.fit/media/coach-routine.webm?v=4",
+    "bytes": 321218,
+    "sha256": "c9fc19ae1511b4f5f01d7bb784f399272d85b8e666036c5ee5b6383ba9885af5"
+  },
+  {
+    "path": "media/coach-routine.mp4",
+    "source": "https://tensora.fit/media/coach-routine.mp4?v=4",
+    "bytes": 279113,
+    "sha256": "132784aade1a34a1c86be4823dae162ee2fc6c91d7ed7bf913de5d98001b4ff4"
+  },
+  {
+    "path": "media/coach-routine.jpg",
+    "source": "https://tensora.fit/media/coach-routine.jpg?v=4",
+    "bytes": 44915,
+    "sha256": "96dab9a27d67bf2bd2574d822be95ea18f4ca9a8b03d3fa2e83b0fdadd0e9a56"
+  },
+  {
+    "path": "media/coach-routine-dark.webm",
+    "source": "https://tensora.fit/media/coach-routine-dark.webm?v=5",
+    "bytes": 402460,
+    "sha256": "7d6fb084e8ec5c4112f660a880e9c338015856951a25dcab61e2ad25a2d96f5f"
+  },
+  {
+    "path": "media/coach-routine-dark.mp4",
+    "source": "https://tensora.fit/media/coach-routine-dark.mp4?v=5",
+    "bytes": 400329,
+    "sha256": "59802490051251329b6c492dcbcf58ddfe1e92dd7b5ba233c46cd085056543dd"
+  },
+  {
+    "path": "media/coach-routine-dark.jpg",
+    "source": "https://tensora.fit/media/coach-routine-dark.jpg?v=5",
+    "bytes": 46563,
+    "sha256": "b9c6d5d38bf1f543a834e6011ac7f20eb2ae4518b4e485842e091ba9ea55dc34"
+  },
+  {
+    "path": "media/grind-add-alternative.webm",
+    "source": "https://tensora.fit/media/grind-add-alternative.webm?v=4",
+    "bytes": 550807,
+    "sha256": "b9bdd7c428f758d1cbca8ffa6ad6281ad9a27cd3096289302b834d1fbec11a19"
+  },
+  {
+    "path": "media/grind-add-alternative.mp4",
+    "source": "https://tensora.fit/media/grind-add-alternative.mp4?v=4",
+    "bytes": 457882,
+    "sha256": "22d5d33771270c07111beb8fba2ef734a8db8890ad6ee41aed450ef9a5ceddaa"
+  },
+  {
+    "path": "media/grind-add-alternative.jpg",
+    "source": "https://tensora.fit/media/grind-add-alternative.jpg?v=4",
+    "bytes": 55320,
+    "sha256": "81a5d933ecad5c87e9d3e7f3c8cb7876f88b854357a250d6b1637c8212144328"
+  },
+  {
+    "path": "media/grind-add-alternative-dark.webm",
+    "source": "https://tensora.fit/media/grind-add-alternative-dark.webm?v=5",
+    "bytes": 562174,
+    "sha256": "8a428c8e020e8bc27c7e1bbdb2abbe9f04c131afb3030b7cc9513c1358fe7a23"
+  },
+  {
+    "path": "media/grind-add-alternative-dark.mp4",
+    "source": "https://tensora.fit/media/grind-add-alternative-dark.mp4?v=5",
+    "bytes": 433053,
+    "sha256": "c5fcf3758aae7a7e47a6ee32426d1ea61ea6a07cdeeea1debe49f76f82df5a60"
+  },
+  {
+    "path": "media/grind-add-alternative-dark.jpg",
+    "source": "https://tensora.fit/media/grind-add-alternative-dark.jpg?v=5",
+    "bytes": 55844,
+    "sha256": "b75778b81eed62c2c5fee56cd992f2792f60c20b9f99a0268d24573b0a90b08d"
+  },
+  {
+    "path": "media/grind-how-to.webm",
+    "source": "https://tensora.fit/media/grind-how-to.webm?v=4",
+    "bytes": 643459,
+    "sha256": "2cc698121a71a23b603ab42bed509be1bf29106d9a1e77dc965ed784ab3bd8d1"
+  },
+  {
+    "path": "media/grind-how-to.mp4",
+    "source": "https://tensora.fit/media/grind-how-to.mp4?v=4",
+    "bytes": 566008,
+    "sha256": "451ad9028ca5c2d400bbc299c80a3566cb98afdadd102bac0d24e4b6bbd735f0"
+  },
+  {
+    "path": "media/grind-how-to.jpg",
+    "source": "https://tensora.fit/media/grind-how-to.jpg?v=4",
+    "bytes": 44923,
+    "sha256": "e11da6b50b7d67c23b6f6697f48f1646cd99233c8750e1f21b3783dfc7089219"
+  },
+  {
+    "path": "media/grind-how-to-dark.webm",
+    "source": "https://tensora.fit/media/grind-how-to-dark.webm?v=5",
+    "bytes": 632563,
+    "sha256": "dcabcdf7dcd3c195049ee33d4ec27625d53e445fb54039220100e33bae4e486c"
+  },
+  {
+    "path": "media/grind-how-to-dark.mp4",
+    "source": "https://tensora.fit/media/grind-how-to-dark.mp4?v=5",
+    "bytes": 498648,
+    "sha256": "81462d0de0dfba7f20cc9201831f06745e91a77a14bdb8399a1a2b2a66d0704e"
+  },
+  {
+    "path": "media/grind-how-to-dark.jpg",
+    "source": "https://tensora.fit/media/grind-how-to-dark.jpg?v=5",
+    "bytes": 48774,
+    "sha256": "395217c0ab6625c7f003f97d314e58b39a9d4724a299dce27bd434e730bb1589"
+  },
+  {
+    "path": "media/grind-log-set.webm",
+    "source": "https://tensora.fit/media/grind-log-set.webm?v=4",
+    "bytes": 333309,
+    "sha256": "541ea0e0d25f349b44f756138987c39987771bae7e7c89fe49678f1366a23758"
+  },
+  {
+    "path": "media/grind-log-set.mp4",
+    "source": "https://tensora.fit/media/grind-log-set.mp4?v=4",
+    "bytes": 286503,
+    "sha256": "4e46b206e91670404ba4de6d7c18fae3e3faa9f303b2ff0d551ad825a7818410"
+  },
+  {
+    "path": "media/grind-log-set.jpg",
+    "source": "https://tensora.fit/media/grind-log-set.jpg?v=4",
+    "bytes": 36116,
+    "sha256": "14582c346f18029eeb7235e05946b778eedd66db9493d6227d34d52996df1f9c"
+  },
+  {
+    "path": "media/grind-log-set-dark.webm",
+    "source": "https://tensora.fit/media/grind-log-set-dark.webm?v=5",
+    "bytes": 141698,
+    "sha256": "0a164f3636f0cdde64abec55f3ea11c6e6bd2a86119c6d570c05da3eda98a174"
+  },
+  {
+    "path": "media/grind-log-set-dark.mp4",
+    "source": "https://tensora.fit/media/grind-log-set-dark.mp4?v=5",
+    "bytes": 140164,
+    "sha256": "b6996a3289774d6f6bebdd91d7db287483d50be135aa65b89c1772525def8495"
+  },
+  {
+    "path": "media/grind-log-set-dark.jpg",
+    "source": "https://tensora.fit/media/grind-log-set-dark.jpg?v=5",
+    "bytes": 35300,
+    "sha256": "b0897bd73c304331188b6185503b9c98279a2e470f18b5bc24081a480ceb1b87"
+  },
+  {
+    "path": "media/physique-3d.webm",
+    "source": "https://tensora.fit/media/physique-3d.webm?v=4",
+    "bytes": 141463,
+    "sha256": "56ca605c93327faa8a28573695c2b69031aab33da700a806598e1ad8e92cee82"
+  },
+  {
+    "path": "media/physique-3d.mp4",
+    "source": "https://tensora.fit/media/physique-3d.mp4?v=4",
+    "bytes": 121060,
+    "sha256": "3e5a3fc75731f7d528419f2a4a688c60718b601390c91d2e0615daa27226322f"
+  },
+  {
+    "path": "media/physique-3d.jpg",
+    "source": "https://tensora.fit/media/physique-3d.jpg?v=4",
+    "bytes": 25561,
+    "sha256": "b16ef4cdb358d50b43f91c19eb41329988df9d68e47aa71350f86e89cffd4817"
+  },
+  {
+    "path": "media/physique-3d-dark.webm",
+    "source": "https://tensora.fit/media/physique-3d-dark.webm?v=5",
+    "bytes": 115826,
+    "sha256": "27534ef367848789977678fa0a80ba3fb03e7944f7b37ecc8b70fec54c3b8623"
+  },
+  {
+    "path": "media/physique-3d-dark.mp4",
+    "source": "https://tensora.fit/media/physique-3d-dark.mp4?v=5",
+    "bytes": 104301,
+    "sha256": "3b7700c34dfc2ad78a09a2efef7e0771a16c02f4342ccdc39020a16f9498c187"
+  },
+  {
+    "path": "media/physique-3d-dark.jpg",
+    "source": "https://tensora.fit/media/physique-3d-dark.jpg?v=5",
+    "bytes": 35989,
+    "sha256": "71f8741bc9037b96957f91e6b373e6eeba2833b9af15dee14e73c7f17c372aa8"
+  },
+  {
+    "path": "media/physique-period.webm",
+    "source": "https://tensora.fit/media/physique-period.webm?v=4",
+    "bytes": 177611,
+    "sha256": "58e263d91072fc6b16b4d0e006c6efd564547ee31b63d58fea0d4b6ad0daa494"
+  },
+  {
+    "path": "media/physique-period.mp4",
+    "source": "https://tensora.fit/media/physique-period.mp4?v=4",
+    "bytes": 160633,
+    "sha256": "eb6e954e6f7ff428caf75ee3e21ea2192d6b5c84a47a75d0753e3452119de0dd"
+  },
+  {
+    "path": "media/physique-period.jpg",
+    "source": "https://tensora.fit/media/physique-period.jpg?v=4",
+    "bytes": 30696,
+    "sha256": "aad1eab36f682c49d33984410290b2323845a8e430433c2f3c3a18fff6256b36"
+  },
+  {
+    "path": "media/physique-period-dark.webm",
+    "source": "https://tensora.fit/media/physique-period-dark.webm?v=5",
+    "bytes": 153897,
+    "sha256": "ec54134fa80ae1ba915f80a9bd3d4e23c4ca3d548b19696700328d0d464cb832"
+  },
+  {
+    "path": "media/physique-period-dark.mp4",
+    "source": "https://tensora.fit/media/physique-period-dark.mp4?v=5",
+    "bytes": 137300,
+    "sha256": "c68a648b2febfe888fab07aafa6678dbd96616e1457c8ab758b9dcffac2eb9dd"
+  },
+  {
+    "path": "media/physique-period-dark.jpg",
+    "source": "https://tensora.fit/media/physique-period-dark.jpg?v=5",
+    "bytes": 34002,
+    "sha256": "ba3b2e67948df9990849a1e7587e543c1394e8be137040fa480d72dd9bb3dcf8"
+  },
+  {
+    "path": "media/physique-recovery.webm",
+    "source": "https://tensora.fit/media/physique-recovery.webm?v=4",
+    "bytes": 329354,
+    "sha256": "9e852ac5ebc85f366698fe700e2fa3fb5f840339891be7b556e152a0539bec8b"
+  },
+  {
+    "path": "media/physique-recovery.mp4",
+    "source": "https://tensora.fit/media/physique-recovery.mp4?v=4",
+    "bytes": 250965,
+    "sha256": "16ab75a7e0d212986d52c2e22c7b663035d345687b0974d72a18ab4eda1cb218"
+  },
+  {
+    "path": "media/physique-recovery.jpg",
+    "source": "https://tensora.fit/media/physique-recovery.jpg?v=4",
+    "bytes": 35070,
+    "sha256": "12a906d955ef8206f6b66dea1f77709954ca646e495cabad2a7961e435c7508e"
+  },
+  {
+    "path": "media/physique-recovery-dark.webm",
+    "source": "https://tensora.fit/media/physique-recovery-dark.webm?v=5",
+    "bytes": 266917,
+    "sha256": "434c4e40d566223f866d4636af056206e7f35a4319a4d691464391d94e38f2c4"
+  },
+  {
+    "path": "media/physique-recovery-dark.mp4",
+    "source": "https://tensora.fit/media/physique-recovery-dark.mp4?v=5",
+    "bytes": 259070,
+    "sha256": "39a6193f5db15d2d5daaf6b47c32d62dd6a235ee45a3ef13eea1adc66d2f067d"
+  },
+  {
+    "path": "media/physique-recovery-dark.jpg",
+    "source": "https://tensora.fit/media/physique-recovery-dark.jpg?v=5",
+    "bytes": 34885,
+    "sha256": "2b93df43c749c6fb743c0564291bf50957239634c57fd19a2fc29241aabbe050"
+  },
+  {
+    "path": "media/physique-strength.webm",
+    "source": "https://tensora.fit/media/physique-strength.webm?v=4",
+    "bytes": 435045,
+    "sha256": "92a35b58aa9af5761247aae615e7048e19f31e0605330704f79e520ed5214550"
+  },
+  {
+    "path": "media/physique-strength.mp4",
+    "source": "https://tensora.fit/media/physique-strength.mp4?v=4",
+    "bytes": 456365,
+    "sha256": "da2a25a4b88f3fb1477bf0aeb8e97cce8322cb92c0e5e8854a47e19791dd6807"
+  },
+  {
+    "path": "media/physique-strength.jpg",
+    "source": "https://tensora.fit/media/physique-strength.jpg?v=4",
+    "bytes": 37198,
+    "sha256": "266dc28990a450dbbb36c97c97ce581f52e53973357f0dd46454e3a77a2befc8"
+  },
+  {
+    "path": "media/physique-strength-dark.webm",
+    "source": "https://tensora.fit/media/physique-strength-dark.webm?v=5",
+    "bytes": 668007,
+    "sha256": "bd4e3df3debaa5bd000002f389deb39eeb6ff101a6102b14a80a07d54a8e4ca9"
+  },
+  {
+    "path": "media/physique-strength-dark.mp4",
+    "source": "https://tensora.fit/media/physique-strength-dark.mp4?v=5",
+    "bytes": 556783,
+    "sha256": "97b852589e7b6d3494b7963adcd656825a036496da35d54880d2bac4dc121f97"
+  },
+  {
+    "path": "media/physique-strength-dark.jpg",
+    "source": "https://tensora.fit/media/physique-strength-dark.jpg?v=5",
+    "bytes": 43457,
+    "sha256": "faf432617fc75c8068138f8181014512dd85de10799f8ac92917969cf07a870d"
+  },
+  {
+    "path": "media/pivot-calendar-month.webm",
+    "source": "https://tensora.fit/media/pivot-calendar-month.webm?v=4",
+    "bytes": 973636,
+    "sha256": "30bd37031ffb1f7ac7f505b4d5d9d35c082619074173e694bc9fb12778b6418c"
+  },
+  {
+    "path": "media/pivot-calendar-month.mp4",
+    "source": "https://tensora.fit/media/pivot-calendar-month.mp4?v=4",
+    "bytes": 951649,
+    "sha256": "d20386d60ebdd25142b088911813526b4ad635ec8b0b8b05d2a49bb22f26128d"
+  },
+  {
+    "path": "media/pivot-calendar-month.jpg",
+    "source": "https://tensora.fit/media/pivot-calendar-month.jpg?v=4",
+    "bytes": 42364,
+    "sha256": "4b39b308aa5c051e95da91b3fa955b6bf32a8a22571c873be4c6cd789fff33c2"
+  },
+  {
+    "path": "media/pivot-calendar-month-dark.webm",
+    "source": "https://tensora.fit/media/pivot-calendar-month-dark.webm?v=5",
+    "bytes": 754846,
+    "sha256": "d6438a3f86f214a2c97f8fb2dd0892ce8d6ff79fd77d8dd8ed86b4e24d349853"
+  },
+  {
+    "path": "media/pivot-calendar-month-dark.mp4",
+    "source": "https://tensora.fit/media/pivot-calendar-month-dark.mp4?v=5",
+    "bytes": 924769,
+    "sha256": "ca1e34c1fec7918d55a0cef08df901d31c2608ab35df2ecbbd5295a73bf1cfc1"
+  },
+  {
+    "path": "media/pivot-calendar-month-dark.jpg",
+    "source": "https://tensora.fit/media/pivot-calendar-month-dark.jpg?v=5",
+    "bytes": 34873,
+    "sha256": "b2e0592ed29e457f30bbc82b7072a2c1496866e921c5307863886448d6f6f3ad"
+  },
+  {
+    "path": "media/pivot-measures.webm",
+    "source": "https://tensora.fit/media/pivot-measures.webm?v=4",
+    "bytes": 443605,
+    "sha256": "b40a264a55cbd23f487517c73a2aa6c52a10c1324bb7dc254791f2bceece0c63"
+  },
+  {
+    "path": "media/pivot-measures.mp4",
+    "source": "https://tensora.fit/media/pivot-measures.mp4?v=4",
+    "bytes": 398859,
+    "sha256": "0d6a6d930286c65b9f8b74bef2ab720018c3b89ef6f5b3ba2c82d869bdaaea8b"
+  },
+  {
+    "path": "media/pivot-measures.jpg",
+    "source": "https://tensora.fit/media/pivot-measures.jpg?v=4",
+    "bytes": 30529,
+    "sha256": "964927e505722ce4a397f31773c094c7a69e708caec29532cfef2b1999ad39c4"
+  },
+  {
+    "path": "media/pivot-measures-dark.webm",
+    "source": "https://tensora.fit/media/pivot-measures-dark.webm?v=5",
+    "bytes": 440286,
+    "sha256": "14b822b730c8aa745f995a3484f99a34ec029243a92e965baf8ee8aee2d982cd"
+  },
+  {
+    "path": "media/pivot-measures-dark.mp4",
+    "source": "https://tensora.fit/media/pivot-measures-dark.mp4?v=5",
+    "bytes": 474252,
+    "sha256": "7413e40e22c4d5c17cf2272595bb506254f9f874ffcc8f5e24e095153cc7260e"
+  },
+  {
+    "path": "media/pivot-measures-dark.jpg",
+    "source": "https://tensora.fit/media/pivot-measures-dark.jpg?v=5",
+    "bytes": 26738,
+    "sha256": "b5e7dffb28541d12cd8e0d40efda695a6b5b9c378ce4bac122b102d97cb78bb0"
+  },
+  {
+    "path": "media/pivot-stats-calendar.webm",
+    "source": "https://tensora.fit/media/pivot-stats-calendar.webm?v=4",
+    "bytes": 190399,
+    "sha256": "817552f3ab312595fc2b71ce01c328c5fe6afa7f0b32489355a02a32ac80364a"
+  },
+  {
+    "path": "media/pivot-stats-calendar.mp4",
+    "source": "https://tensora.fit/media/pivot-stats-calendar.mp4?v=4",
+    "bytes": 202158,
+    "sha256": "aa1e674645c60d966a5658f716001a8dd91687197099a328fe9c40e3cf897710"
+  },
+  {
+    "path": "media/pivot-stats-calendar.jpg",
+    "source": "https://tensora.fit/media/pivot-stats-calendar.jpg?v=4",
+    "bytes": 24729,
+    "sha256": "0f87f5645563b87bd65677c78e7c4c4280a89df83e692fb4896fbb9a81d5f5a8"
+  },
+  {
+    "path": "media/pivot-stats-calendar-dark.webm",
+    "source": "https://tensora.fit/media/pivot-stats-calendar-dark.webm?v=5",
+    "bytes": 368713,
+    "sha256": "daefba87343a406283ba047decf694d8cc3e8e3fdc0a263a4824a28aa3227054"
+  },
+  {
+    "path": "media/pivot-stats-calendar-dark.mp4",
+    "source": "https://tensora.fit/media/pivot-stats-calendar-dark.mp4?v=5",
+    "bytes": 384644,
+    "sha256": "434531145e2b1dca1f74bb08fef8247e6d51657f3c44424ab0068f81e9042b13"
+  },
+  {
+    "path": "media/pivot-stats-calendar-dark.jpg",
+    "source": "https://tensora.fit/media/pivot-stats-calendar-dark.jpg?v=5",
+    "bytes": 40463,
+    "sha256": "f347f8c56bb72e8fb1d7671e9a282d1fdcbf442a7a237195b755e8ef1fe376af"
+  },
+  {
+    "path": "media/pivot-training-chart.webm",
+    "source": "https://tensora.fit/media/pivot-training-chart.webm?v=4",
+    "bytes": 158127,
+    "sha256": "f45f21157838240779572168a787d2238d6785df2102ae277febbc5d488d216d"
+  },
+  {
+    "path": "media/pivot-training-chart.mp4",
+    "source": "https://tensora.fit/media/pivot-training-chart.mp4?v=4",
+    "bytes": 157608,
+    "sha256": "bb85a4e4fc57b61eca0d1054fe47f7587495c592834261fb80a1176f2bca8637"
+  },
+  {
+    "path": "media/pivot-training-chart.jpg",
+    "source": "https://tensora.fit/media/pivot-training-chart.jpg?v=4",
+    "bytes": 32438,
+    "sha256": "4d1c07d7b383a626784ce7ce708a5bd61303a6768c07afda2414f5fdfd7c0e39"
+  },
+  {
+    "path": "media/pivot-training-chart-dark.webm",
+    "source": "https://tensora.fit/media/pivot-training-chart-dark.webm?v=5",
+    "bytes": 158185,
+    "sha256": "c85f5362787e580cb5b532b13e9c6ff27f02767dda0a31aa73c96752eb9c5862"
+  },
+  {
+    "path": "media/pivot-training-chart-dark.mp4",
+    "source": "https://tensora.fit/media/pivot-training-chart-dark.mp4?v=5",
+    "bytes": 172613,
+    "sha256": "0158ab38da798bcefaec8475e1ef34285ea00e9e7d32a4964d80dfba6cc070f3"
+  },
+  {
+    "path": "media/pivot-training-chart-dark.jpg",
+    "source": "https://tensora.fit/media/pivot-training-chart-dark.jpg?v=5",
+    "bytes": 29895,
+    "sha256": "c8884bbd8cce36e30a4f9d4ed1501f45ddef3eeb9a552cffa627c281adc45589"
+  },
+  {
+    "path": "media/pivot-workout-detail.webm",
+    "source": "https://tensora.fit/media/pivot-workout-detail.webm?v=4",
+    "bytes": 359010,
+    "sha256": "389205ca2857103d7fc813a0ee29493f5cd67fc001da9d2c58f7f56fa038f1a1"
+  },
+  {
+    "path": "media/pivot-workout-detail.mp4",
+    "source": "https://tensora.fit/media/pivot-workout-detail.mp4?v=4",
+    "bytes": 385409,
+    "sha256": "cc066620f536707a76fe0c4076953f487d67cbaf3f04de63ed12677d3a346017"
+  },
+  {
+    "path": "media/pivot-workout-detail.jpg",
+    "source": "https://tensora.fit/media/pivot-workout-detail.jpg?v=4",
+    "bytes": 39492,
+    "sha256": "ee68d63129112cfda9f72a7034d86e55e1031c3f2cc616a5c612d96a08407462"
+  },
+  {
+    "path": "media/pivot-workout-detail-dark.webm",
+    "source": "https://tensora.fit/media/pivot-workout-detail-dark.webm?v=5",
+    "bytes": 446374,
+    "sha256": "e10ff441a38446b34f147f0e483938e8d0d0868a9e841b02d2e0aaeb2138d92a"
+  },
+  {
+    "path": "media/pivot-workout-detail-dark.mp4",
+    "source": "https://tensora.fit/media/pivot-workout-detail-dark.mp4?v=5",
+    "bytes": 432422,
+    "sha256": "9e771874b8f51507b9f9d15b5aba21c59b764839ef210bd5e929ec85657e8b4c"
+  },
+  {
+    "path": "media/pivot-workout-detail-dark.jpg",
+    "source": "https://tensora.fit/media/pivot-workout-detail-dark.jpg?v=5",
+    "bytes": 31295,
+    "sha256": "47f6cba30b2f67b01f4bc1498b5b200454a05210dd5c530438b90a32bfa7cd6a"
+  }
+]
