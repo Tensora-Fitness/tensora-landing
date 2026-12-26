@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="en" data-theme="light"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Support · Tensora</title>
+<meta name="description" content="Get help with the Tensora app, your account, Tensora Pro and connecting ChatGPT or Claude.">
+<link rel="icon" type="image/png" href="/brand/tensora-icon-t-64.png">
+<script>try{var t=localStorage.getItem("tensora-theme");if(t==="dark"||t==="light")document.documentElement.dataset.theme=t;else document.documentElement.removeAttribute("data-theme")}catch(e){document.documentElement.removeAttribute("data-theme")}</script>
+<style>
+@font-face{font-family:Inter;src:url("/fonts/inter-400.ttf") format("truetype");font-weight:400;font-display:swap}@font-face{font-family:Inter;src:url("/fonts/inter-500.ttf") format("truetype");font-weight:500;font-display:swap}@font-face{font-family:Inter;src:url("/fonts/inter-600.ttf") format("truetype");font-weight:600;font-display:swap}
+:root{--bg:#f5f7f9;--surface:#fff;--ink:#0f172a;--muted:#5b6270;--line:#e3e7ee;--primary:#4e44d4;--ease:cubic-bezier(0.22,1,0.36,1)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#181818;--surface:#1F1F1F;--ink:#fff;--muted:#a3a3a3;--line:#313131;--primary:#8f88ff}}
+:root[data-theme="dark"]{--bg:#181818;--surface:#1F1F1F;--ink:#fff;--muted:#a3a3a3;--line:#313131;--primary:#8f88ff}
+html{scroll-behavior:smooth}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+body{margin:0;background-color:var(--bg);background-image:linear-gradient(rgba(78,68,212,.07) 1px,transparent 1px),linear-gradient(90deg,rgba(78,68,212,.07) 1px,transparent 1px);background-size:32px 32px;color:var(--muted);font-family:Inter,system-ui,sans-serif;padding:24px 16px;box-sizing:border-box;min-height:100vh}
+main{max-width:780px;width:100%;margin:0 auto;background:var(--surface);border:1px solid var(--line);border-radius:8px;padding:40px;display:grid;gap:16px;box-sizing:border-box}
+h1{margin:0;color:var(--ink);font-size:36px;line-height:40px;font-weight:600;text-wrap:balance}
+h2{margin:20px 0 0;color:var(--ink);font-size:22px;line-height:28px;font-weight:600;scroll-margin-top:16px}
+h3{margin:4px 0 0;color:var(--ink);font-size:17px;line-height:24px;font-weight:600;scroll-margin-top:16px}
+p,li{margin:0;font-size:16px;line-height:24px;text-wrap:pretty}
+ul,ol{margin:0;padding-left:22px;display:grid;gap:6px}
+strong{color:var(--ink);font-weight:600}
+a{color:var(--primary)}
+.meta{font-size:14px}
+.box{border:1px solid var(--line);border-radius:8px;padding:16px 20px;display:grid;gap:8px}
+nav.toc ol{columns:2;column-gap:32px;display:block}nav.toc li{break-inside:avoid;margin-bottom:4px;font-size:15px}
+.table-wrap{overflow-x:auto;-webkit-overflow-scrolling:touch}
+table{width:100%;min-width:560px;border-collapse:collapse;font-size:15px;line-height:22px}
+th,td{text-align:left;vertical-align:top;padding:10px 8px;border-top:1px solid var(--line)}
+th{color:var(--ink);font-weight:600}
+a.btn{justify-self:start;display:inline-flex;gap:8px;padding:8px 12px;border-radius:8px;background:var(--primary);color:#fff;text-decoration:none;font-weight:600;transition:transform 300ms var(--ease)}a.btn:hover{transform:translateY(-1px)}a.btn:active{transform:scale(0.98)}
+a:focus-visible{outline:2px solid var(--primary);outline-offset:3px}
+@media (max-width:640px){main{padding:24px}h1{font-size:30px;line-height:36px}nav.toc ol{columns:1}table{min-width:0}thead{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}tr{display:block;border-top:1px solid var(--line);padding:8px 0}td{display:block;border:0;padding:4px 0}td[data-label]::before{content:attr(data-label);display:block;color:var(--ink);font-weight:600;font-size:13px;line-height:18px}}
+.logo{justify-self:start;display:inline-flex;border-radius:6px}@media (prefers-color-scheme:dark){:root:not([data-theme="light"]) .logo{background:#fff;padding:5px 8px}}:root[data-theme="dark"] .logo{background:#fff;padding:5px 8px}
+</style></head>
+<body><main>
+<a class="logo" href="/" aria-label="Tensora home"><img src="/brand/tensora-logo-wordmark.webp" alt="Tensora" height="36" style="height:36px;width:auto;display:block"></a>
+<h1>Support</h1>
+<p>Email us and we will help: <strong><a href="mailto:contactus@tensora.fit">contactus@tensora.fit</a></strong></p>
+<div class="box">
+<p><strong>What to include</strong></p>
+<ul>
+<li>What you were doing and what happened, with the exact message if there was one</li>
+<li>Your phone model and Tensora app version</li>
+<li>Write from the email address on your Tensora account if it is about your account</li>
+</ul>
+<p>Never send us your password.</p>
+</div>
+<h2 id="ai-apps">Connect ChatGPT, Claude or another AI app</h2>
+<ol>
+<li>In the AI app, add Tensora. If it is not listed, add a custom connector or MCP server with this address: <strong>https://mcp.tensora.fit/mcp</strong></li>
+<li>Sign in with the account you use in the Tensora app and select <strong>Allow access</strong>.</li>
+<li>Ask a question, such as “What did I train this week?”</li>
+</ol>
+<ul>
+<li><strong>“Needs an active Tensora Pro subscription”:</strong> you can connect without Pro, but answers need it. Check that you signed in with the account that has Pro.</li>
+<li><strong>“There is no Tensora account for this sign-in”:</strong> sign in to the Tensora app once with the same account, then try again.</li>
+<li><strong>To disconnect:</strong> remove Tensora in the AI app's settings.</li>
+</ul>
+<p>The connection can only read your training. See <a href="/privacy.html#ai-apps">what is shared</a>.</p>
+<h2 id="account">Your account</h2>
+<ul>
+<li><strong>Delete your account:</strong> in the app, open <strong>Profile</strong> and tap <strong>Delete account</strong>, or follow the <a href="/delete-account.html">account deletion steps</a>.</li>
+<li><strong>Privacy question or a copy of your data:</strong> email <a href="mailto:contactus@tensora.fit">contactus@tensora.fit</a>. See your <a href="/privacy.html#rights">rights</a>.</li>
+</ul>
+<h2 id="pro">Tensora Pro</h2>
+<p>Google Play or the Apple App Store handles payment, cancellation and refunds. Manage your subscription in the store you bought it from. If you paid but Pro is not active, email us.</p>
+<h2 id="safety">Pain or injury</h2>
+<p>We cannot give medical advice. Stop the exercise and speak to a doctor or another qualified professional. In an emergency, call your local emergency number.</p>
+<p><a href="/terms.html">Terms of use</a> · <a href="/privacy.html">Privacy policy</a></p>
+<a class="btn" href="/">Back to Tensora</a>
+</main></body></html>

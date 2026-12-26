@@ -44,14 +44,10 @@ Each demo retains optional pause/play and enlarged-view controls; offscreen vide
 
 Theme switching loads the original matching light/dark recordings and remembers the choice locally. All assets are served locally, and no analytics script is included.
 
-## Early access
+## Google Play
 
-The original page has an empty `SIGNUP_ENDPOINT`. This version validates email addresses but does **not** pretend to save them. Until a service is connected, it offers a clearly labeled email request to `contactus@tensora.fit`. Clicking that link opens the user's email app; it does not send automatically.
-
-To connect an existing signup service, copy `.env.example` to `.env.local` and set `VITE_SIGNUP_ENDPOINT`. The service must accept `POST` with JSON `{ "email": "you@example.com" }` and return a successful HTTP status only when accepted. Rebuild after changing the variable. No database or mailing-list service is provisioned.
+Every “Get the app” button opens the Google Play listing (`PLAY_URL` in `src/main.js`). The page collects no email addresses.
 
 ## Validation
 
-The smoke test checks that every original copy block is visible without clicking, all 17 feature demos remain visible at every breakpoint, and all eight FAQ answers are expanded in the page. It also checks the full gradient/grid cards, Inter 800 headline, every archived asset's hash, responsive overflow, logo and video proportions, original media playback, both themes, pause/reduced-motion behavior, enlarged demos, mobile navigation, and form validation. It runs axe accessibility checks and writes screenshots and a report into `artifacts/`.
-
-Form-service success and failure paths are tested against intercepted local requests. The tests do not submit email addresses to a live service.
+The smoke test checks that every original copy block is visible without clicking, all 17 feature demos remain visible at every breakpoint, and all eight FAQ answers are expanded in the page. It also checks the full gradient/grid cards, Inter 800 headline, every archived asset's hash, responsive overflow, logo and video proportions, original media playback, both themes, pause/reduced-motion behavior, enlarged demos, mobile navigation, and the Google Play links. It runs axe accessibility checks and writes screenshots and a report into `artifacts/`.

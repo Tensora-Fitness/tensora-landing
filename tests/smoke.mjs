@@ -3,7 +3,6 @@ import { createHash } from "node:crypto";
 import { mkdir, readFile, writeFile } from "node:fs/promises";
 import { chromium } from "playwright";
 import AxeBuilder from "@axe-core/playwright";
-import { createServer } from "vite";
 
 const baseURL = process.env.TEST_URL || "http://127.0.0.1:5175";
 const output = process.env.TEST_OUTPUT || "artifacts";
@@ -34,13 +33,12 @@ const browser = await chromium.launch({
     "/Applications/Google Chrome.app/Contents/MacOS/Google Chrome",
   headless: true,
 });
-let fixtureServer;
 const errors = [];
 
 function monitor(page) {
   page.on("pageerror", (error) => errors.push(error.message));
   page.on("response", (response) => {
-    if (response.status() >= 400 && !response.url().includes("__signup-test"))
+    if (response.status() >= 400)
       errors.push(`${response.status()} ${response.url()}`);
   });
 }
@@ -388,30 +386,16 @@ try {
     "All feature recordings visible without tabs or carousels",
   );
 
-  // Both forms: invalid input stays local, valid input offers the honest fallback.
-  for (const form of await page.locator("[data-signup]").all()) {
-    const input = form.locator("input");
-    await form.locator("button").click();
-    assert.equal(await input.getAttribute("aria-invalid"), "true");
-    await input.fill("incomplete@address");
-    await form.locator("button").click();
-    assert.equal(await input.getAttribute("aria-invalid"), "true");
-    await input.fill("preview@example.com");
-    await form.locator("button").click();
-    const message = await form.locator(".form-message").innerText();
-    assert.match(message, /Online signup is not available yet/);
-    assert.doesNotMatch(message, /Thanks|saved|We will email/);
-    assert.match(
-      await form.locator(".form-message a").getAttribute("href"),
-      /^mailto:contactus@tensora\.fit/,
-    );
-    await input.fill("");
-  }
+  // Header, mobile menu, hero and final section all open the Google Play listing.
+  const playLinks = await page.locator("[data-play]").evaluateAll((links) => links.map((a) => [a.href, a.target, a.rel]));
+  assert.equal(playLinks.length, 4);
+  for (const link of playLinks) assert.deepEqual(link, ["https://play.google.com/store/apps/details?id=com.blueprint.gym&hl=en_IN", "_blank", "noopener"]);
+  assert.doesNotMatch(await page.locator("body").innerText(), /early access/i);
   const answers = await page.locator(".faq-item p").all();
   assert.equal(answers.length, 8);
   for (const answer of answers) assert.ok(await answer.isVisible());
   report.checks.push(
-    "Honest unconfigured signup fallback and email validation",
+    "Google Play links in the header, menu, hero and final section",
     "All eight FAQ answers visible without clicking",
   );
 
@@ -542,59 +526,6 @@ try {
   await reduced.close();
   report.checks.push("Reduced-motion default and deliberate manual playback");
 
-  // A local fixture injects a service endpoint; every POST is intercepted, never sent.
-  fixtureServer = await createServer({
-    configFile: false,
-    server: { host: "127.0.0.1", port: 0 },
-    define: {
-      "import.meta.env.VITE_SIGNUP_ENDPOINT": JSON.stringify("/__signup-test"),
-    },
-  });
-  await fixtureServer.listen();
-  const address = fixtureServer.httpServer.address();
-  const formPage = await browser.newPage({
-    viewport: { width: 1440, height: 1000 },
-  });
-  monitor(formPage);
-  let signupStatus = 503;
-  const submissions = [];
-  await formPage.route("**/__signup-test", async (route) => {
-    submissions.push(route.request().postDataJSON());
-    await route.fulfill({
-      status: signupStatus,
-      contentType: "application/json",
-      body: "{}",
-    });
-  });
-  await formPage.goto(`http://127.0.0.1:${address.port}`, {
-    waitUntil: "networkidle",
-  });
-  await formPage.locator("#email-top").fill("fixture@example.com");
-  await formPage.locator("#get button").click();
-  await formPage.waitForFunction(() =>
-    document
-      .querySelector("#email-top-msg")
-      .textContent.includes("could not save"),
-  );
-  assert.equal(
-    await formPage.locator("#email-top").inputValue(),
-    "fixture@example.com",
-  );
-  signupStatus = 201;
-  await formPage.locator("#get button").click();
-  await formPage.waitForFunction(() =>
-    document.querySelector("#email-top-msg").textContent.includes("Thanks."),
-  );
-  assert.equal(await formPage.locator("#email-top").inputValue(), "");
-  assert.deepEqual(submissions, [
-    { email: "fixture@example.com" },
-    { email: "fixture@example.com" },
-  ]);
-  await formPage.close();
-  report.checks.push(
-    "Configured signup error/success paths with intercepted local requests",
-  );
-
   assert.deepEqual(errors, [], "Browser or network errors");
   report.checks.push(
     "No browser errors or missing resources",
@@ -629,6 +560,5 @@ try {
   );
   throw error;
 } finally {
-  await fixtureServer?.close();
   await browser.close();
 }

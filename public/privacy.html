@@ -2,7 +2,7 @@
 <html lang="en" data-theme="light"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Privacy policy · Tensora</title>
 <meta name="description" content="How the Tensora training app and tensora.fit collect, use, share, keep and delete your data, including health data, photos, location and AI features.">
-<link rel="icon" type="image/png" href="/brand/tensora-icon-64.png">
+<link rel="icon" type="image/png" href="/brand/tensora-icon-t-64.png">
 <script>try{var t=localStorage.getItem("tensora-theme");if(t==="dark"||t==="light")document.documentElement.dataset.theme=t;else document.documentElement.removeAttribute("data-theme")}catch(e){document.documentElement.removeAttribute("data-theme")}</script>
 <style>
 @font-face{font-family:Inter;src:url("/fonts/inter-400.ttf") format("truetype");font-weight:400;font-display:swap}@font-face{font-family:Inter;src:url("/fonts/inter-500.ttf") format("truetype");font-weight:500;font-display:swap}@font-face{font-family:Inter;src:url("/fonts/inter-600.ttf") format("truetype");font-weight:600;font-display:swap}
@@ -32,9 +32,9 @@ a:focus-visible{outline:2px solid var(--primary);outline-offset:3px}
 @media (max-width:640px){main{padding:24px}h1{font-size:30px;line-height:36px}nav.toc ol{columns:1}table{min-width:0}thead{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}tr{display:block;border-top:1px solid var(--line);padding:8px 0}td{display:block;border:0;padding:4px 0}td[data-label]::before{content:attr(data-label);display:block;color:var(--ink);font-weight:600;font-size:13px;line-height:18px}}
 .logo{justify-self:start;display:inline-flex;border-radius:6px}@media (prefers-color-scheme:dark){:root:not([data-theme="light"]) .logo{background:#fff;padding:5px 8px}}:root[data-theme="dark"] .logo{background:#fff;padding:5px 8px}
 </style></head><body><main>
-<a class="logo" href="/" aria-label="Tensora home"><img src="/brand/tensora-logo.webp" alt="Tensora" height="36" style="height:36px;width:auto;display:block"></a>
+<a class="logo" href="/" aria-label="Tensora home"><img src="/brand/tensora-logo-wordmark.webp" alt="Tensora" height="36" style="height:36px;width:auto;display:block"></a>
 <h1>Privacy policy</h1>
-<p class="meta">Effective 28 November 2026 · Last updated 28 November 2026</p>
+<p class="meta">Last updated 27 December 2026</p>
 <p>This policy explains how Tensora collects, uses, shares, keeps and deletes personal data when you use the Tensora app for Android and iOS (the “app”) and the website tensora.fit (the “site”). It also serves as our Consumer Health Data Privacy Policy for US state health-data laws (see <a href="#health-data">section 12</a>).</p>
 
 <div class="box">
@@ -43,7 +43,8 @@ a:focus-visible{outline:2px solid var(--primary);outline-offset:3px}
 <li>We collect what we need to plan and track your training: your account, training profile, workouts and body measurements. Much of it is health and fitness data, and we treat it as sensitive.</li>
 <li>Physique photos stay on your phone. Photos you use to measure your shoulder-to-waist ratio are analysed in memory on our own server and then discarded. We never store them, never use them to identify you and never send them to another company.</li>
 <li>We do not sell your data, share it for advertising, show ads, or use analytics, advertising or crash-reporting trackers.</li>
-<li>Our AI coach and planner send a minimum of training information to our AI provider, never your name, email address, photos or precise location, and that provider may not train its models on it.</li>
+<li>Our AI features work from your training preferences, exercise history, height, weight and gender. We never add your name, email address, phone number, account ID, photos or location, so what we send does not tell the AI provider who you are.</li>
+<li>You can connect Tensora to an AI app of your choice, such as ChatGPT or Claude. It is off until you connect it, it can only read, and you can disconnect at any time.</li>
 <li>You can delete your account and all of its data from inside the app at any time. You must be 18 or older to use Tensora.</li>
 </ul>
 </div>
@@ -53,7 +54,7 @@ a:focus-visible{outline:2px solid var(--primary);outline-offset:3px}
 <li><a href="#collect">What we collect</a></li>
 <li><a href="#not-collect">What we do not collect</a></li>
 <li><a href="#use">How we use data, and our legal bases</a></li>
-<li><a href="#ai">AI features</a></li>
+<li><a href="#ai">AI features and AI apps you connect</a></li>
 <li><a href="#photos">Photos and body measurement</a></li>
 <li><a href="#share">Who we share data with</a></li>
 <li><a href="#where">Where data is stored and transferred</a></li>
@@ -77,7 +78,7 @@ a:focus-visible{outline:2px solid var(--primary);outline-offset:3px}
 <p>You sign in with Google or with an email address and password. Sign-in is provided by Google Firebase Authentication, which stores your email address, a password hash (for email sign-in), and for Google sign-in your name and profile picture. Firebase also sends our account emails, such as address verification and password reset. Our server receives only a signed sign-in token, from which it records your Firebase user ID and email address. We never see your password or your Google password.</p>
 
 <h3>2.2 Training profile</h3>
-<p>What you enter to get a plan: height, body weight, preferred units, goal, training experience, training days and session length, available equipment, where you train, sex (you may choose not to say), any injuries you tell us about (body region and severity), and your time zone.</p>
+<p>What you enter to get a plan: height, body weight, preferred units, goal, training experience, training days and session length, available equipment, where you train, sex (you may choose not to say), any injuries you choose to tell us about (body areas to leave out, severity or a note), and your time zone.</p>
 
 <h3>2.3 Workouts and body measurements</h3>
 <ul>
@@ -120,25 +121,50 @@ a:focus-visible{outline:2px solid var(--primary);outline-offset:3px}
 <tr><td>Create and secure your account; keep you signed in</td><td>Account, technical data</td><td>Performing our contract with you; legitimate interest in security</td></tr>
 <tr><td>Build plans, log workouts, show progress and statistics</td><td>Training profile, workouts, measurements</td><td>Contract; <strong>explicit consent</strong> for health data, which you give when you enter it</td></tr>
 <tr><td>Measure shoulder-to-waist ratio from a photo</td><td>The photo, processed in memory</td><td>Explicit consent, given each time you start a measurement</td></tr>
-<tr><td>AI coach answers and AI plan generation</td><td>Minimum training data needed (section 5)</td><td>Explicit consent, given when you use the feature</td></tr>
+<tr><td>AI coach answers and AI plan generation</td><td>The training data listed in section 5.1</td><td>Explicit consent, given when you use the feature</td></tr>
+<tr><td>Sharing with an AI app you connect</td><td>The training data listed in section 5.2</td><td>Explicit consent, given when you select “Allow access”</td></tr>
 <tr><td>Find nearby gyms</td><td>Approximate current location</td><td>Consent, given through the location permission and by tapping the button</td></tr>
 <tr><td>Manage subscriptions</td><td>Purchase records</td><td>Contract</td></tr>
 <tr><td>Answer support requests and rights requests</td><td>What you send us</td><td>Contract; legal obligation</td></tr>
 <tr><td>Prevent abuse, fix faults, comply with law</td><td>Technical data and records needed</td><td>Legitimate interests; legal obligation</td></tr>
 </tbody></table></div>
 <p>We do not use your data for advertising, profiling for marketing, or selling to anyone. We do not make decisions about you based solely on automated processing that have legal or similarly significant effects. AI-generated plans and coach answers are suggestions you can ignore, edit or regenerate.</p>
-<p>Tensora is a training tool, not a medical device. We do not diagnose, treat or monitor any medical condition, and we do not use your data to do so. Speak to a qualified professional before training with an injury or health condition.</p>
+<p>Tensora is a training tool, not a medical device. We do not diagnose, treat or monitor any medical condition, and we do not use your data to do so. Speak to a qualified professional before training with an injury or health condition. Which injuries, body areas and preferences you enter is your own choice, and suggestions depend on them being correct. See our <a href="/terms.html#safety">terms of use</a>.</p>
 
-<h2 id="ai">5. AI features</h2>
-<p>The coach chat and the AI workout planner use large language models from Anthropic (Claude), accessed through Anthropic's commercial API by our server.</p>
+<h2 id="ai">5. AI features and AI apps you connect</h2>
+<h3 id="ai-tensora">5.1 The AI inside Tensora</h3>
+<p>The coach chat and the AI workout planner use large language models from <strong>DeepSeek</strong>, called by our server. Coach requests pass through Cloudflare on the way.</p>
+<div class="table-wrap"><table>
+<thead><tr><th>Feature</th><th>What the AI receives</th></tr></thead>
+<tbody>
+<tr><td>Workout planner</td><td>Your goal, experience, training days, session length, training place and equipment; your gender, height and weight; your completed exercises, sets, repetitions, load and effort from the last 28 days; exercises you recently did or dislike; and any note you add to the plan</td></tr>
+<tr><td>Coach chat</td><td>The messages in your chat, and the training information needed to answer them, such as your preferences, workout summaries, progress and recovery status</td></tr>
+<tr><td>Injury choices, in app versions that offer them</td><td>The body areas you choose to leave out and the injury note you write, so that the planner can skip exercises that may not suit you</td></tr>
+</tbody></table></div>
 <ul>
-<li><strong>What is sent:</strong> for the coach, your messages that day and the training information the coach needs to answer, such as your training profile, recent workout summaries and recovery status. For the planner, your experience, session length, target muscle groups, recent and disliked exercises, and any note you add.</li>
-<li><strong>What is never sent:</strong> your name, email address, account identifiers, photos or precise location. Our server rejects personal-identity fields before anything is sent.</li>
-<li><strong>Training and retention:</strong> under Anthropic's commercial terms, data we send is not used to train Anthropic's models and is kept by Anthropic only for a limited period for safety and abuse monitoring.</li>
+<li><strong>No personal identity is sent:</strong> we never add your name, email address, phone number, account ID, photos or location. What the AI receives is a set of training numbers with no owner attached, a bit like a device serial number without knowing who has the device. Height, weight, gender and exercise history on their own do not tell the AI provider who you are, and the same values could belong to many people.</li>
+<li><strong>Only Tensora can make the link:</strong> our own server knows which account the data belongs to, so that it can show you the result. We do not give that link to the AI provider. On our side we still protect this data as your personal data.</li>
+<li><strong>What you type is sent as you wrote it.</strong> Please leave names, contact details and medical records out of chat messages and notes.</li>
+<li><strong>Where it goes:</strong> DeepSeek handles this information under its own terms and stores data in China. We do not control how long DeepSeek keeps it or whether DeepSeek uses it to improve its models. If you do not want this, do not use the AI features.</li>
 <li><strong>Our side:</strong> we do not log the content of your coach messages on our server. Your chat history is stored only on your phone.</li>
-<li><strong>Accuracy:</strong> AI output can be wrong. Use your own judgement and stop any exercise that causes pain.</li>
+<li><strong>Accuracy:</strong> AI output can be wrong, including exercises or weights that are too hard for you. Use your own judgement and stop any exercise that causes pain. See our <a href="/terms.html#safety">terms of use</a>.</li>
 </ul>
 <p>If we change AI provider, we will update this section before the change takes effect.</p>
+
+<h3 id="ai-apps">5.2 AI apps and agents you connect</h3>
+<p>Your training data is yours. You are free to use it with an AI app or agent you choose, such as ChatGPT, Claude or Google Antigravity. Nothing is shared until you sign in and select “Allow access” for that app. Answers need an active Tensora Pro subscription.</p>
+<div class="table-wrap"><table>
+<thead><tr><th>A connected app can read</th><th>It cannot read</th></tr></thead>
+<tbody>
+<tr><td>Training preferences: goal, experience, units, training place, training days, session length, equipment and time zone</td><td>Your name, email address, phone number or Tensora account ID</td></tr>
+<tr><td>Height and weight</td><td>Your gender, injuries or injury notes</td></tr>
+<tr><td>Workouts: names, dates, exercises, sets, repetitions, load and effort, plus progress worked out from them</td><td>Your gym's name or location, photos, body measurements or coach chats</td></tr>
+</tbody></table></div>
+<ul>
+<li><strong>Read-only:</strong> a connected app cannot add, change or delete anything in Tensora.</li>
+<li><strong>After it is shared:</strong> the company behind the app handles the data under its own privacy policy, and may link it to your account with that company. We do not control what it does with it, so read its policy first.</li>
+<li><strong>Stopping:</strong> remove Tensora in the AI app at any time. Access also ends after 30 days without use, or when you delete your Tensora account. Data the app already received stays with that company; ask them to delete it.</li>
+</ul>
 
 <h2 id="photos">6. Photos and body measurement</h2>
 <ul>
@@ -150,22 +176,22 @@ a:focus-visible{outline:2px solid var(--primary);outline-offset:3px}
 </ul>
 
 <h2 id="share">7. Who we share data with</h2>
-<p>We do not sell personal data, share it for cross-context behavioural advertising, or give it to data brokers. We share data only with service providers that process it for us under contract and only for the purposes below:</p>
+<p>We do not sell personal data, share it for cross-context behavioural advertising, or give it to data brokers. We share data only with the service providers below, for the purposes shown, and with AI apps you choose to connect (<a href="#ai-apps">section 5.2</a>):</p>
 <div class="table-wrap"><table>
 <thead><tr><th>Provider</th><th>Purpose</th><th>Data</th></tr></thead>
 <tbody>
 <tr><td>Google Cloud (Cloud Run, Cloud SQL)</td><td>Hosting our server and database</td><td>All server-side data in this policy, request logs</td></tr>
 <tr><td>Google Firebase Authentication and Google Sign-In</td><td>Sign-in and account emails</td><td>Account information</td></tr>
 <tr><td>Google Maps Platform (Places)</td><td>Finding nearby gyms when you ask</td><td>Coordinates sent from our server, not linked to your identity</td></tr>
-<tr><td>Anthropic</td><td>AI coach and planner</td><td>See section 5</td></tr>
+<tr><td>DeepSeek (China)</td><td>AI coach and planner</td><td>Training data without your name, email, phone number or account ID (section 5.1)</td></tr>
 <tr><td>RevenueCat, Google Play, Apple App Store</td><td>Purchases and subscriptions</td><td>Purchase records and your Tensora user ID</td></tr>
-<tr><td>Cloudflare</td><td>Delivering and protecting the website</td><td>Website visitors' IP address and request data</td></tr>
+<tr><td>Cloudflare</td><td>Delivering and protecting the website, our app server, coach requests and AI app connections</td><td>IP address, request data and the content passing through</td></tr>
 </tbody></table></div>
 <p>We may also disclose data (a) if required by law, court order or a valid request from a public authority, after checking that the request is lawful and disclosing only what is required; (b) to protect the safety, rights or property of our users, the public or Tensora; or (c) as part of a merger, acquisition or sale of assets, in which case the recipient must honour this policy and we will tell you before your data becomes subject to a different policy.</p>
 <p>Tensora has no public profiles, feeds or social sharing. Your workouts and measurements are not visible to other users.</p>
 
 <h2 id="where">8. Where data is stored and transferred</h2>
-<p>Our server and database run on Google Cloud in Mumbai, India. Some providers above process data in other countries, including the United States. Where the law requires it, we rely on appropriate safeguards for these transfers, such as the European Commission's Standard Contractual Clauses and the UK International Data Transfer Addendum included in our providers' data processing terms. Transfers from India are made only to countries not restricted by the Government of India.</p>
+<p>Our server and database run on Google Cloud in Mumbai, India. Some providers above process data in other countries, including the United States and, for the AI features, China. Data protection law in those countries may differ from yours. We send data to DeepSeek in China only when you use an AI feature, based on your consent. For our other providers, where the law requires it, we rely on appropriate safeguards for these transfers, such as the European Commission's Standard Contractual Clauses and the UK International Data Transfer Addendum included in our providers' data processing terms. Transfers from India are made only to countries not restricted by the Government of India.</p>
 
 <h2 id="retention">9. How long we keep data</h2>
 <div class="table-wrap"><table>
@@ -182,7 +208,7 @@ a:focus-visible{outline:2px solid var(--primary);outline-offset:3px}
 </tbody></table></div>
 
 <h2 id="delete">10. Deleting your account</h2>
-<p>In the app, open <strong>Account → Delete account</strong>. After you confirm your identity, Tensora immediately:</p>
+<p>In the app, open the <strong>Profile</strong> tab and tap <strong>Delete account</strong>. Alternatively, follow the steps on our <a href="/delete-account.html">account deletion page</a>. After you confirm your identity, Tensora immediately:</p>
 <ol>
 <li>deletes your profile, plans, workouts, measurements and every other record linked to you from our database;</li>
 <li>deletes your sign-in account from Firebase Authentication; and</li>
@@ -197,7 +223,7 @@ a:focus-visible{outline:2px solid var(--primary);outline-offset:3px}
 <li>tell you what personal data we hold about you and how we use and share it, and give you a copy in a portable format;</li>
 <li>correct or complete inaccurate data (most of it you can edit directly in the app);</li>
 <li>delete your data;</li>
-<li>withdraw consent at any time, which does not affect processing already done (for example, stop using the AI coach, revoke location or camera permission, or delete measurements);</li>
+<li>withdraw consent at any time, which does not affect processing already done (for example, stop using the AI coach, disconnect an AI app, revoke location or camera permission, or delete measurements);</li>
 <li>object to or restrict processing based on legitimate interests; and</li>
 <li>nominate another person to exercise your rights if you die or become unable to (India).</li>
 </ul>
@@ -210,7 +236,7 @@ a:focus-visible{outline:2px solid var(--primary);outline-offset:3px}
 <li><strong>Health data we collect:</strong> body weight, height, body fat percentage, body circumferences, shoulder-to-waist ratio, physique photos (kept on your phone), injuries you report, sex, and workout and recovery information (see <a href="#collect">section 2</a>).</li>
 <li><strong>Sources:</strong> you, directly, and calculations from what you enter (for example, recovery status and the ratio from a photo you choose).</li>
 <li><strong>Purposes:</strong> only to provide the features you ask for, as described in <a href="#use">section 4</a>. We collect and share it only with your consent or as strictly necessary to provide the service you requested.</li>
-<li><strong>Sharing:</strong> only with the service providers in <a href="#share">section 7</a>, under contracts limiting their use to providing services to us. We never sell consumer health data and do not use geofencing around health-care facilities.</li>
+<li><strong>Sharing:</strong> only with the service providers in <a href="#share">section 7</a>, including DeepSeek for the AI features, and with AI apps you connect yourself (<a href="#ai-apps">section 5.2</a>). We never sell consumer health data and do not use geofencing around health-care facilities.</li>
 <li><strong>Your rights:</strong> to confirm whether we collect, share or sell your health data; to get a list of all third parties and affiliates we shared it with and their contact details; to withdraw consent; and to have it deleted. Use the process in <a href="#rights">section 11</a>, including the right to appeal. If your appeal is denied you may contact your state Attorney General.</li>
 </ul>
 

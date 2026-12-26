@@ -509,54 +509,11 @@ p {
   max-width: 560px;
   margin-top: 30px;
 }
-.signup-field {
-  display: flex;
-  background: var(--surface);
-  padding: 6px;
-  border: 1px solid var(--line);
-  border-radius: 11px;
-  box-shadow: 0 3px 12px rgba(15, 23, 42, 0.025);
-}
-.signup input {
-  min-width: 0;
-  flex: 1;
-  width: 100%;
-  border: 0;
-  background: transparent;
-  padding: 14px;
-  color: var(--ink);
-  font-size: 16px;
-  border-radius: 5px;
-}
-.signup input::placeholder {
-  color: var(--muted);
-  opacity: 1;
-}
-.signup input[aria-invalid="true"] {
-  outline: 2px solid var(--err);
-  outline-offset: -2px;
-}
-.signup .button {
+.get-app .button {
   padding: 14px 17px;
   font-size: 14px;
   min-height: 52px;
   gap: 16px;
-}
-.form-message {
-  font-size: 14px;
-  line-height: 1.65;
-  max-width: 560px;
-}
-.form-message:not(:empty) {
-  margin-top: 12px;
-}
-.form-message a {
-  text-decoration: underline;
-  text-underline-offset: 3px;
-  color: var(--primary);
-}
-.form-message.is-error {
-  color: var(--err);
 }
 .hero-explore {
   margin-top: 24px;
@@ -1362,7 +1319,7 @@ p {
   margin-top: 24px;
   max-width: 550px;
 }
-.cta-copy .signup {
+.cta-copy .get-app {
   margin-top: 30px;
   max-width: 560px;
 }
@@ -1665,13 +1622,7 @@ p {
   .hero-stage .demo {
     width: 250px;
   }
-  .hero .signup-field {
-    display: block;
-  }
-  .hero .signup input {
-    min-height: 51px;
-  }
-  .hero .signup button {
+  .hero .get-app .button {
     width: 100%;
     justify-content: space-between;
   }
@@ -1841,13 +1792,7 @@ p {
   .cta-copy h2 {
     font-size: 43px;
   }
-  .cta-copy .signup-field {
-    display: block;
-  }
-  .cta-copy .signup input {
-    min-height: 52px;
-  }
-  .cta-copy .signup button {
+  .cta-copy .get-app .button {
     width: 100%;
     justify-content: space-between;
   }
@@ -2064,19 +2009,11 @@ p {
     max-width: 100%;
     margin-top: 26px;
   }
-  .hero .signup-field {
-    display: block;
-    padding: 6px;
-  }
-  .hero .signup button {
+  .hero .get-app .button {
     width: 100%;
     justify-content: space-between;
     font-size: 15px;
     padding-inline: 17px;
-    min-height: 53px;
-  }
-  .hero .signup input {
-    font-size: 16px;
     min-height: 53px;
   }
   .hero-explore {
@@ -2393,13 +2330,10 @@ p {
     font-size: 17px;
     margin-top: 23px;
   }
-  .cta-copy .signup {
+  .cta-copy .get-app {
     margin-top: 27px;
   }
-  .cta-copy .signup input {
-    font-size: 16px;
-  }
-  .cta-copy .signup button {
+  .cta-copy .get-app .button {
     font-size: 15px;
   }
   .cta-art {

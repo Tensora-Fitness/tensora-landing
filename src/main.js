@@ -26,7 +26,7 @@ const subtitles = {
   coach: "Programs",
 };
 const logo = (footer = false) =>
-  `<a class="brand" href="#top" aria-label="Tensora${footer ? ", back to top" : ", home"}"><img src="/brand/tensora-logo.webp" width="362" height="120" alt="Tensora" /></a>`;
+  `<a class="brand" href="#top" aria-label="Tensora${footer ? ", back to top" : ", home"}"><img src="/brand/tensora-logo-wordmark.webp" width="756" height="240" alt="Tensora" /></a>`;
 const themeName = () => (root.dataset.theme === "dark" ? "-dark" : "");
 
 function video(clip, label, hero = false) {
@@ -49,16 +49,10 @@ function media(clip, label, id, hero = false) {
   </figure>`;
 }
 
-function signup(id) {
-  return `<form class="signup" data-signup novalidate>
-    <div class="signup-field">
-      <label class="sr-only" for="email-${id}">Email address</label>
-      <input id="email-${id}" name="email" type="email" autocomplete="email" placeholder="you@example.com" required aria-describedby="email-${id}-msg" />
-      <button class="button button-primary" type="submit">Get early access ${icon("arrow")}</button>
-    </div>
-    <p class="form-message" id="email-${id}-msg" role="status" aria-live="polite"></p>
-  </form>`;
-}
+const PLAY_URL = "https://play.google.com/store/apps/details?id=com.blueprint.gym&hl=en_IN";
+const playLink = (className, label, iconName) =>
+  `<a class="${className}" href="${esc(PLAY_URL)}" target="_blank" rel="noopener" data-play>${label} ${icon(iconName)}<span class="sr-only"> (opens in a new tab)</span></a>`;
+const getApp = () => `<div class="get-app">${playLink("button button-primary", "Get it on Google Play", "diagonal")}</div>`;
 
 function supportingFeatures(chapter) {
   return `<div class="supporting-features" data-count="${chapter.demos.length - 1}">
@@ -116,7 +110,7 @@ app.innerHTML = `
       <div class="header-actions">
         <button class="icon-button motion-toggle" type="button" aria-label="Pause animations" aria-pressed="false">${icon("pause")}</button>
         <button class="icon-button theme-toggle" type="button" aria-label="Switch to dark mode" aria-pressed="false">${icon("moon")}</button>
-        <a class="button button-small button-primary header-cta" href="#get">Get early access ${icon("diagonal")}</a>
+        ${playLink("button button-small button-primary header-cta", "Get the app", "diagonal")}
         <button class="icon-button menu-toggle" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="mobile-menu">${icon("menu")}</button>
       </div>
     </div>
@@ -125,7 +119,7 @@ app.innerHTML = `
         .map(([id, name]) => `<a href="#${id}">${name} ${icon("diagonal")}</a>`)
         .join("")}
       <a href="#faq">FAQ ${icon("diagonal")}</a><a href="#contact">Contact ${icon("diagonal")}</a>
-      <a href="#get">Get early access ${icon("arrow")}</a>
+      ${playLink("", "Get it on Google Play", "diagonal")}
     </nav>
   </header>
   <main id="main">
@@ -134,7 +128,7 @@ app.innerHTML = `
         <p class="hero-eyebrow"><span class="status-dot"></span>${esc(content.hero.eyebrow)}</p>
         <h1 id="hero-title">Train for<br />the body<br />you are<br /><span>building</span><span class="title-period" aria-hidden="true">.</span></h1>
         <p class="hero-description">${esc(content.hero.description)}</p>
-        <div id="get">${signup("top")}</div>
+        <div id="get">${getApp()}</div>
         <a class="text-link hero-explore" href="#plan">Explore the app ${icon("down")}</a>
       </div>
       <div class="hero-stage gradient-card">
@@ -189,7 +183,7 @@ app.innerHTML = `
       <div class="faq-list">${content.faq.map((item) => `<article class="faq-item"><h3>${esc(item.question)}</h3><p>${esc(item.answer)}</p></article>`).join("")}</div>
     </section>
     <section class="final-cta wrap" aria-labelledby="final-title"><div class="cta-panel blue-gradient">
-      <div class="cta-copy"><p class="eyebrow">Your next chapter</p><h2 id="final-title">Train for the body<br />you are building</h2><p>Join early access and be among the first to plan, log and see every muscle you train.</p>${signup("bottom")}</div>
+      <div class="cta-copy"><p class="eyebrow">Your next chapter</p><h2 id="final-title">Train for the body<br />you are building</h2><p>Get Tensora on Google Play and start to plan, log and see every muscle you train.</p>${getApp()}</div>
       <div class="cta-art" aria-hidden="true"><span class="cta-circle circle-a"></span><span class="cta-circle circle-b"></span><span class="cta-circle circle-c"></span>${icon("diagonal")}</div>
     </div></section>
     <section class="contact section-space wrap" id="contact" aria-labelledby="contact-title">
@@ -197,7 +191,7 @@ app.innerHTML = `
       <div class="contact-links"><a href="mailto:contactus@tensora.fit">${icon("mail")}<span><small>Email</small>contactus@tensora.fit</span>${icon("diagonal")}</a><a href="https://github.com/TensoraHealthAndFitness" target="_blank" rel="noopener noreferrer" aria-label="TensoraHealthAndFitness on GitHub (opens in a new tab)">${icon("github")}<span><small>GitHub</small>Tensora<wbr />Health<wbr />And<wbr />Fitness</span>${icon("diagonal")}</a></div>
     </section>
   </main>
-  <footer class="site-footer wrap">${logo(true)}<p>© 2026 Tensora, an app by Tensora</p><nav aria-label="Footer"><a href="/privacy.html">Privacy policy</a><a href="/terms.html">Terms</a><a href="#contact">Contact</a><a href="#top">Back to top ${icon("diagonal")}</a></nav></footer>
+  <footer class="site-footer wrap">${logo(true)}<p>© 2026 Tensora, an app by Tensora</p><nav aria-label="Footer"><a href="/support.html">Support</a><a href="/privacy.html">Privacy policy</a><a href="/terms.html">Terms</a><a href="#contact">Contact</a><a href="#top">Back to top ${icon("diagonal")}</a></nav></footer>
   <dialog class="demo-dialog" aria-labelledby="dialog-title"><div class="dialog-header"><h2 id="dialog-title">App demo</h2><button class="icon-button dialog-close" aria-label="Close demo" type="button">${icon("close")}</button></div><div class="dialog-media"></div></dialog>
 `;
 
@@ -567,74 +561,3 @@ const sectionObserver = new IntersectionObserver(
   { rootMargin: "-34% 0px -65% 0px" },
 );
 chapters.forEach((section) => sectionObserver.observe(section));
-
-// The source site has no signup endpoint. Never claim an address was saved without one.
-const signupEndpoint = import.meta.env.VITE_SIGNUP_ENDPOINT?.trim();
-document.querySelectorAll("[data-signup]").forEach((form) => {
-  const input = form.querySelector("input");
-  const message = form.querySelector(".form-message");
-  const button = form.querySelector("button");
-  const say = (text, error = false) => {
-    message.textContent = text;
-    message.classList.toggle("is-error", error);
-  };
-  input.addEventListener("input", () => {
-    if (input.getAttribute("aria-invalid") !== "true" || input.validity.valid) {
-      input.removeAttribute("aria-invalid");
-      say("");
-    }
-  });
-  form.addEventListener("submit", async (event) => {
-    event.preventDefault();
-    const email = input.value.trim();
-    if (
-      !email ||
-      !input.validity.valid ||
-      !/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(email)
-    ) {
-      input.setAttribute("aria-invalid", "true");
-      say(
-        email
-          ? "That email address looks incomplete. Check it and try again."
-          : "Enter your email address to join early access.",
-        true,
-      );
-      input.focus();
-      return;
-    }
-    input.removeAttribute("aria-invalid");
-    if (!signupEndpoint) {
-      say("Online signup is not available yet. ");
-      const link = document.createElement("a");
-      link.href = `mailto:contactus@tensora.fit?subject=${encodeURIComponent("Tensora early access")}&body=${encodeURIComponent(`I would like to join Tensora early access.\nEmail: ${email}`)}`;
-      link.textContent = "Request early access by email";
-      message.append(link);
-      return;
-    }
-    button.disabled = true;
-    button.setAttribute("aria-busy", "true");
-    say("Saving your address…");
-    const controller = new AbortController();
-    const timeout = setTimeout(() => controller.abort(), 15000);
-    try {
-      const response = await fetch(signupEndpoint, {
-        method: "POST",
-        headers: { "Content-Type": "application/json" },
-        body: JSON.stringify({ email }),
-        signal: controller.signal,
-      });
-      if (!response.ok) throw new Error("Signup failed");
-      form.reset();
-      say(`Thanks. We will email ${email} when early access opens.`);
-    } catch {
-      say(
-        "We could not save your address. Check your connection and try again.",
-        true,
-      );
-    } finally {
-      clearTimeout(timeout);
-      button.disabled = false;
-      button.removeAttribute("aria-busy");
-    }
-  });
-});
