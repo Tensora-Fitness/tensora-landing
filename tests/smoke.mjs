@@ -392,11 +392,11 @@ try {
   for (const link of playLinks) assert.deepEqual(link, ["https://play.google.com/store/apps/details?id=com.blueprint.gym&hl=en_IN", "_blank", "noopener"]);
   assert.doesNotMatch(await page.locator("body").innerText(), /early access/i);
   const answers = await page.locator(".faq-item p").all();
-  assert.equal(answers.length, 8);
+  assert.equal(answers.length, 9);
   for (const answer of answers) assert.ok(await answer.isVisible());
   report.checks.push(
     "Google Play links in the header, menu, hero and final section",
-    "All eight FAQ answers visible without clicking",
+    "All nine FAQ answers visible without clicking",
   );
 
   for (const viewport of [

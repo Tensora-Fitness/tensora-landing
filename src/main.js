@@ -1,5 +1,6 @@
 import content from "../content.json";
 import { icon } from "./icons.js";
+import { aiFaq, aiSection, initAi } from "./ai.js";
 
 const app = document.querySelector("#app");
 const root = document.documentElement;
@@ -106,6 +107,7 @@ app.innerHTML = `
         ${Object.entries(names)
           .map(([id, name]) => `<a href="#${id}">${name}</a>`)
           .join("")}
+        <a href="#ai">AI apps</a>
       </nav>
       <div class="header-actions">
         <button class="icon-button motion-toggle" type="button" aria-label="Pause animations" aria-pressed="false">${icon("pause")}</button>
@@ -118,7 +120,7 @@ app.innerHTML = `
       ${Object.entries(names)
         .map(([id, name]) => `<a href="#${id}">${name} ${icon("diagonal")}</a>`)
         .join("")}
-      <a href="#faq">FAQ ${icon("diagonal")}</a><a href="#contact">Contact ${icon("diagonal")}</a>
+      <a href="#ai">AI apps ${icon("diagonal")}</a><a href="#faq">FAQ ${icon("diagonal")}</a><a href="#contact">Contact ${icon("diagonal")}</a>
       ${playLink("", "Get it on Google Play", "diagonal")}
     </nav>
   </header>
@@ -165,6 +167,7 @@ app.innerHTML = `
       </div>
     </div></section>
     ${content.chapters.map(chapter).join("")}
+    ${aiSection()}
     <section class="statement" aria-label="What Tensora is for"><div class="wrap"><span class="eyebrow">Built around your training</span><p>${esc(content.statement)}</p>${icon("diagonal")}</div></section>
     <section class="how section-space wrap" aria-labelledby="how-title">
       <header class="section-heading"><p class="eyebrow">How it works</p><h2 id="how-title">From first open to first map in three steps</h2></header>
@@ -180,7 +183,7 @@ app.innerHTML = `
     </section>
     <section class="faq-section section-space wrap" id="faq" aria-labelledby="faq-title">
       <header><p class="eyebrow">FAQ</p><h2 id="faq-title">Questions before you start</h2><a class="text-link" href="#contact">Talk to the team ${icon("diagonal")}</a></header>
-      <div class="faq-list">${content.faq.map((item) => `<article class="faq-item"><h3>${esc(item.question)}</h3><p>${esc(item.answer)}</p></article>`).join("")}</div>
+      <div class="faq-list">${[...content.faq, aiFaq].map((item) => `<article class="faq-item"><h3>${esc(item.question)}</h3><p>${esc(item.answer)}</p></article>`).join("")}</div>
     </section>
     <section class="final-cta wrap" aria-labelledby="final-title"><div class="cta-panel blue-gradient">
       <div class="cta-copy"><p class="eyebrow">Your next chapter</p><h2 id="final-title">Train for the body<br />you are building</h2><p>Get Tensora on Google Play and start to plan, log and see every muscle you train.</p>${getApp()}</div>
@@ -194,6 +197,8 @@ app.innerHTML = `
   <footer class="site-footer wrap">${logo(true)}<p>© 2026 Tensora, an app by Tensora</p><nav aria-label="Footer"><a href="/support.html">Support</a><a href="/privacy.html">Privacy policy</a><a href="/terms.html">Terms</a><a href="#contact">Contact</a><a href="#top">Back to top ${icon("diagonal")}</a></nav></footer>
   <dialog class="demo-dialog" aria-labelledby="dialog-title"><div class="dialog-header"><h2 id="dialog-title">App demo</h2><button class="icon-button dialog-close" aria-label="Close demo" type="button">${icon("close")}</button></div><div class="dialog-media"></div></dialog>
 `;
+
+initAi();
 
 // Feature row: a blue-gradient thumb slides between items, like the app's segmented control.
 // It follows hover/focus as a preview, and otherwise sits on the feature section in view.

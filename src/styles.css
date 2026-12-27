@@ -1090,6 +1090,225 @@ p {
   max-width: 760px;
 }
 
+/* Connect your AI: recreated conversations in the app's blue card, then setup. */
+.ai-cards,
+.ai-setup {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 28px;
+}
+.ai-card {
+  display: flex;
+  flex-direction: column;
+}
+.ai-stage {
+  position: relative;
+  isolation: isolate;
+  flex: 1;
+  display: flex;
+  padding: 24px;
+  margin-bottom: 26px;
+  border-radius: var(--card-radius);
+  background: linear-gradient(135deg, #2434a8 0%, #4e44d4 36%, #7878f4 68%, #b6b9ff 100%);
+}
+.ai-window {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+  min-height: 400px;
+  overflow: hidden;
+  border-radius: 12px;
+  background: #191919;
+  color: #ededed;
+  box-shadow: 0 24px 50px -20px rgba(15, 13, 46, 0.7);
+}
+.ai-window-bar {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 14px 18px;
+  background: #222;
+  font-size: 15px;
+  font-weight: 600;
+}
+.ai-window-body {
+  display: grid;
+  gap: 16px;
+  padding: 20px 18px;
+}
+.ai-window p,
+.ai-window li {
+  color: inherit;
+  font-size: 15px;
+  line-height: 1.55;
+}
+.ai-window strong {
+  color: #fff;
+}
+.ai-window .ai-question {
+  justify-self: end;
+  max-width: 88%;
+  padding: 11px 15px;
+  border-radius: 12px;
+  background: #2b2b2b;
+}
+.ai-window .ai-tool {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  color: #b0b0b0;
+  font-size: 14px;
+}
+.ai-tool img {
+  border-radius: 5px;
+  background: #fff;
+}
+.ai-reply {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin: auto 18px 18px;
+  padding: 11px 14px;
+  border-radius: 12px;
+  background: #2b2b2b;
+  color: #b0b0b0;
+  font-size: 15px;
+}
+.ai-reply .icon {
+  width: 18px;
+  height: 18px;
+}
+.ai-answer ul {
+  margin-top: 8px;
+}
+.ai-answer li {
+  display: flex;
+  justify-content: space-between;
+  gap: 14px;
+  padding-block: 8px;
+  border-top: 1px solid #333;
+  font-size: 14px;
+}
+.ai-answer li span:last-child {
+  white-space: nowrap;
+  font-weight: 600;
+}
+.ai-terminal .ai-window-bar i {
+  width: 11px;
+  height: 11px;
+  border-radius: 50%;
+  background: #ff5f57;
+}
+.ai-terminal .ai-window-bar i:nth-child(2) {
+  background: #febc2e;
+}
+.ai-terminal .ai-window-bar i:nth-child(3) {
+  background: #28c840;
+}
+.ai-terminal .ai-window-bar span {
+  margin-left: 6px;
+  color: #b0b0b0;
+  font-weight: 500;
+}
+.ai-terminal p {
+  font-family: ui-monospace, SFMono-Regular, Consolas, monospace;
+  font-size: 14px;
+  overflow-wrap: anywhere;
+}
+.ai-ok {
+  color: #4ade80;
+}
+.ai-card > p,
+.ai-setup-item > p {
+  margin-top: 10px;
+  font-size: 17px;
+  line-height: 1.6;
+}
+.ai-setup-item > p {
+  margin-bottom: 18px;
+}
+.ai-card h3 {
+  font-size: 26px;
+}
+.ai-setup {
+  margin-top: 64px;
+}
+.ai-setup-item {
+  display: flex;
+  flex-direction: column;
+  padding: 26px;
+  border: 1px solid var(--line);
+  border-radius: var(--card-radius);
+  background: var(--surface);
+}
+.ai-setup-item h3 {
+  font-size: 21px;
+}
+.ai-logos {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 18px;
+}
+.ai-logos img {
+  border-radius: 9px;
+}
+.ai-copy {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-top: auto;
+  padding: 6px 6px 6px 14px;
+  border-radius: 8px;
+  background: var(--raised);
+  color: var(--ink);
+}
+.ai-copy code {
+  flex: 1;
+  min-width: 0;
+  font: 13px/1.5 ui-monospace, SFMono-Regular, Consolas, monospace;
+  overflow-wrap: anywhere;
+}
+.ai-copy .icon-button:hover {
+  background: var(--surface);
+}
+.ai-note {
+  margin-top: 28px;
+  max-width: 900px;
+  font-size: 14px;
+}
+.ai-note a {
+  color: var(--primary);
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+@media (max-width: 1119px) {
+  .ai-cards,
+  .ai-setup {
+    grid-template-columns: 1fr;
+  }
+  .ai-cards {
+    gap: 48px;
+  }
+  .ai-setup {
+    gap: 16px;
+  }
+  .ai-window {
+    min-height: 0;
+  }
+}
+@media (max-width: 700px) {
+  .ai-stage {
+    padding: 14px;
+  }
+  .ai-setup {
+    margin-top: 48px;
+  }
+  .ai-setup-item {
+    padding: 20px;
+  }
+}
+
 .statement {
   position: relative;
   isolation: isolate;

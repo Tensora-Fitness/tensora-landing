@@ -32,6 +32,7 @@ const paths = {
   scale: '<path d="M3 7h18M12 3v17m-5 0h10M6 7l-4 7h8Zm12 0-4 7h8Z"/>',
   globe:
     '<circle cx="12" cy="12" r="9"/><ellipse cx="12" cy="12" rx="4" ry="9"/><path d="M3 12h18"/>',
+  copy: '<rect x="9" y="9" width="12" height="12" rx="2"/><path d="M5 15H4a1 1 0 0 1-1-1V4a1 1 0 0 1 1-1h10a1 1 0 0 1 1 1v1"/>',
   mail: '<rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 6 9 7 9-7"/>',
   github:
     '<path d="M9 19c-4 1-4-2-6-2m14 5v-4a4 4 0 0 0-1-3c3-.3 6-1.4 6-6a5 5 0 0 0-1.5-3.5 5 5 0 0 0-.1-3.5S19 1.7 16 3a13 13 0 0 0-7 0C6 1.7 4.6 2 4.6 2a5 5 0 0 0-.1 3.5A5 5 0 0 0 3 9c0 4.6 3 5.7 6 6a4 4 0 0 0-1 3v4"/>',
